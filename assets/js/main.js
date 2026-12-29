@@ -7,5 +7,5 @@ function loadComponent(file, elementId) {
         .catch(error => console.error('Error loading component:', error));
 }
 
-loadComponent('pages/header.html', 'header-container');
-loadComponent('pages/footer.html', 'footer-container');
+loadComponent('/pages/header.html', 'header-container');
+loadComponent('/pages/footer.html', 'footer-container');
